@@ -1,0 +1,27 @@
+title: "flexpydcmで学ぶ診断分類モデル"
+summary: "診断分類モデル（DCM、認知診断モデル）を、Python のパッケージ flexpydcm を動かしながら学ぶ本です。DINA から G-DINA と下位モデル、EM と変分ベイズ、標準誤差、モデル比較と適合度、Q 行列の検証と LLM による作成、構造モデルまでを、PISA 2000 の読解データなどで順に試します。各章のコードは Google Colab で実行できます。"
+topics: ["python", "statistics", "psychometrics", "jax", "datascience"]
+published: true
+price: 0
+chapters:
+  - 00-introduction
+  - 01-from-irt-to-dcm
+  - 02-attributes-and-q-matrix
+  - 03-general-form
+  - 04-dina-dino
+  - 05-gdina-link
+  - 06-reduced-models
+  - 07-em-by-hand
+  - 08-standard-errors
+  - 09-variational-bayes
+  - 10-scoring
+  - 11-model-comparison
+  - 12-model-fit
+  - 13-q-matrix-validation
+  - 14-llm-q-matrix
+  - 15-structural-models
+  - 16-pisa-walkthrough
+  - 17-beyond
+  - 90-glossary
+  - 91-data
+  - 92-reference

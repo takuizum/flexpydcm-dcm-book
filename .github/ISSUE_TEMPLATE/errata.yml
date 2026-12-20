@@ -1,0 +1,71 @@
+name: 誤りの報告
+description: 本文・数式・コード・出力・図・リンクの誤りを知らせる
+title: "[誤り] "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        『flexpydcmで学ぶ診断分類モデル』の誤りを知らせてくださり、ありがとうございます。
+        章と場所が分かれば、こちらで原稿を確かめて直します。
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: 章
+      options:
+        - "第 0 章: はじめに"
+        - "第 1 章: IRT から DCM へ"
+        - "第 2 章: アトリビュートと Q 行列"
+        - "第 3 章: DCM の一般形"
+        - "第 4 章: DINA と DINO"
+        - "第 5 章: G-DINA とリンク関数"
+        - "第 6 章: 下位モデル"
+        - "第 7 章: EM を自分で書く"
+        - "第 8 章: 標準誤差"
+        - "第 9 章: 変分ベイズ推定"
+        - "第 10 章: アトリビュート習得パタンの推定"
+        - "第 11 章: モデルの比較"
+        - "第 12 章: 適合度"
+        - "第 13 章: Q 行列の検証と推定"
+        - "第 14 章: LLM で Q 行列をつくる"
+        - "第 15 章: 構造モデル: アトリビュートどうしの関係"
+        - "第 16 章: 実データ分析事例: PISA の読解データを最初から最後まで"
+        - "第 17 章: その先へ: 多母集団・多値反応・縦断データ・ノンパラメトリック分類"
+        - "付録 A 用語集"
+        - "付録 B データと利用条件"
+        - "付録 C 記号表・R との対応・文献"
+        - "本全体・その他"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 誤字・脱字・表記
+        - 説明の誤り・分かりにくさ
+        - 数式
+        - コード・出力・Colab ノートブック
+        - 図・表
+        - リンク・参考文献
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: 場所
+      description: 見出しの名前か、該当する文をそのまま貼ってください。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 内容
+      description: どこがどう誤っていると思うかを書いてください。コードの誤りなら、エラーの全文や、flexpydcm と Python の版も書いてもらえると助かります。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 直し方の案（任意）
